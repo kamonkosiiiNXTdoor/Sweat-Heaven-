@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Drinks | Sweet Heaven</title> 
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500&display=swap" rel="stylesheet">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+ 
+    background: linear-gradient(135deg, #e0f7fa 0%, #ffffff 100%);
+    font-family: 'Quicksand', sans-serif;
+    color: #006064;
+    min-height: 100vh;
+}
+
+.header-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 3.5rem;
+    color: #00bcd4;
+    text-shadow: 2px 2px 0px #fff;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #0097a7;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    color: #00acc1;
+    letter-spacing: 1px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 20px 80px;
+}
+
+
+.drinks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+
+.drink-card {
+    background: white;
+    padding: 12px;
+    border-radius: 20px 50px 20px 50px; 
+    box-shadow: 0 8px 25px rgba(0, 188, 212, 0.15);
+    transition: all 0.4s ease-in-out;
+    opacity: 0;
+    animation: slideUp 0.6s forwards;
+}
+
+.drink-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px 45px 15px 45px;
+}
+
+
+.drink-card:hover {
+    transform: rotate(-3deg) translateY(-10px); 
+    box-shadow: 0 15px 35px rgba(0, 188, 212, 0.3);
+    background: #e1f5fe;
+    cursor: pointer;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.magical-footer {
+    position: relative;
+}
+
+.footer-wave {
+    pointer-events: none;
+}
+
+
+
+.drink-card:nth-child(1) { animation-delay: 0.1s; }
+.drink-card:nth-child(2) { animation-delay: 0.2s; }
+.drink-card:nth-child(3) { animation-delay: 0.3s; }
+.drink-card:nth-child(4) { animation-delay: 0.4s; }
+.drink-card:nth-child(5) { animation-delay: 0.5s; }
+.drink-card:nth-child(6) { animation-delay: 0.6s; }
+
+
+.magical-footer {
+    background: #fff5f8;
+    padding-top: 100px;
+    color: #8d6e63;
+}
+
+.footer-wave { position: absolute; top: 0; left: 0; width: 100%; line-height: 0; }
+.footer-wave svg { height: 80px; width: 100%; }
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    padding: 40px 20px;
+}
+
+.footer-links ul { list-style: none; }
+.footer-links a { text-decoration: none; color: #8d6e63; transition: 0.3s; }
+.footer-links a:hover { color: #ff85a1; padding-left: 5px; }
+
+.icon {
+    display: inline-block;
+    background: white;
+    padding: 8px 15px;
+    margin-right: 10px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #ff85a1;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.icon:hover { transform: scale(1.1) rotate(-5deg); background: #ff85a1; color: white; }
+
+.footer-bottom { text-align: center; padding: 20px; border-top: 1px solid #ffecf1; }
+
+
+#scrollTop {
+    display: none;
+    position: fixed;
+    bottom: 30px; right: 30px;
+    background: white;
+    border: none;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+
+
+
+@media (max-width: 900px) {
+    #AboutUs .content { flex-direction: column; }
+    .hero-text h1 { font-size: 50px; }
+}
+    </style>
+</head>
+<body>
+
+    <header class="header-section">
+        <a href="index.html" class="back-link">← Back to Menu</a>
+        <h1>✨ Magical Drinks ✨</h1>
+        <p>Thirst-quenching magic in every drop!</p>
+    </header>
+
+    <main class="container">
+        <div class="drinks-grid">
+            <div class="drink-card"><img src="img/drink.jpg" alt="Refreshment"></div>
+            <div class="drink-card"><img src="img/drink2.jpg" alt="Refreshment"></div>
+            <div class="drink-card"><img src="img/drink3.jpg" alt="Refreshment"></div>
+            <div class="drink-card"><img src="img/drink4.jpg" alt="Refreshment"></div>
+            <div class="drink-card"><img src="img/drink5.jpg" alt="Refreshment"></div>
+            <div class="drink-card"><img src="img/drink6.png" alt="Refreshment"></div>
+            <div class="drink-card"><img src="img/drink7.png" alt="Refreshment"></div>
+            <div class="drink-card"><img src="img/drink8.png" alt="Refreshment"></div>
+            <div class="drink-card"><img src="img/drink9.jpg" alt="Refreshment"></div>
+           
+        </div>
+    </main>
+
+    <footer class="magical-footer">
+    <div class="footer-wave">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+        </svg>
+    </div>
+
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2>Sweet Heaven</h2>
+            <p>Spreading joy, one sprinkle at a time. ✨</p>
+            <div class="social-icons">
+                <a href="#" class="icon">Instagram</a>
+                <a href="#" class="icon">Facebook</a>
+                <a href="#" class="icon">TikTok</a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="#category">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#AboutUs">Special Order</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Visit Us</h3>
+            <p>📍 53 Steve Lane, Pretoria</p>
+            <p>⏰ Mon - Sat: 9am - 8pm</p>
+            <p>📞 076 909 7048</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Sweet Heaven Bakery. All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+</body>
+</html>

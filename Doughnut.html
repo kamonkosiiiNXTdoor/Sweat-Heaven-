@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Doughnuts - Sweet Heaven</title>
+    <link rel="stylesheet" href="doughnutStyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500&display=swap" rel="stylesheet">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  
+    background: linear-gradient(135deg, #fdfcfb 0%, #fbe9f2 100%);
+    font-family: 'Quicksand', sans-serif;
+    color: #4a0e4e;
+    overflow-x: hidden;
+}
+
+.header-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 3.5rem;
+    color: #ff4d6d;
+    text-shadow: 3px 3px 0px #fff;
+    margin: 10px 0;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #9d4edd;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    color: #5a189a;
+    padding-left: 10px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+.doughnut-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 40px;
+}
+.doughnut-card {
+    background: white;
+    padding: 10px;
+    border-radius: 50%; 
+    box-shadow: 0 10px 30px rgba(255, 77, 109, 0.15);
+    transition: all 0.5s ease;
+    animation: float 4s ease-in-out infinite; 
+}
+.doughnut-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%; 
+    border: 5px solid transparent;
+    transition: 0.5s;
+}
+
+.magical-footer {
+    position: relative;
+}
+
+.footer-wave {
+    pointer-events: none;
+}
+
+.doughnut-card:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 20px 40px rgba(157, 78, 221, 0.3);
+    cursor: pointer;
+    animation-play-state: paused;
+}
+
+.doughnut-card:hover img {
+    border-color: #ff4d6d;
+}
+
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+
+.doughnut-card:nth-child(even) {
+    animation-duration: 5s;
+    animation-delay: 0.5s;
+}
+
+.doughnut-card:nth-child(odd) {
+    animation-duration: 3.5s;
+    animation-delay: 0.2s;
+}
+
+.magical-footer {
+    background: #fff5f8;
+    padding-top: 100px;
+    color: #8d6e63;
+}
+
+.footer-wave { position: absolute; top: 0; left: 0; width: 100%; line-height: 0; }
+.footer-wave svg { height: 80px; width: 100%; }
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    padding: 40px 20px;
+}
+
+.footer-links ul { list-style: none; }
+.footer-links a { text-decoration: none; color: #8d6e63; transition: 0.3s; }
+.footer-links a:hover { color: #ff85a1; padding-left: 5px; }
+
+.icon {
+    display: inline-block;
+    background: white;
+    padding: 8px 15px;
+    margin-right: 10px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #ff85a1;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.icon:hover { transform: scale(1.1) rotate(-5deg); background: #ff85a1; color: white; }
+
+.footer-bottom { text-align: center; padding: 20px; border-top: 1px solid #ffecf1; }
+
+
+#scrollTop {
+    display: none;
+    position: fixed;
+    bottom: 30px; right: 30px;
+    background: white;
+    border: none;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+
+@media (max-width: 900px) {
+    #AboutUs .content { flex-direction: column; }
+    .hero-text h1 { font-size: 50px; }
+}
+    </style>
+</head>
+<body>
+
+    <header class="header-section">
+        <a href="index.html" class="back-link">← Back to Menu</a>
+        <h1>🍩 Magical Doughnuts 🍩</h1>
+        <p>Glazed, sprinkled, and filled with joy!</p>
+    </header>
+
+    <main class="container">
+        <div class="doughnut-grid">
+            <div class="doughnut-card"><img src="img/doughnut1.jpg" alt="Doughnut"></div>
+            <div class="doughnut-card"><img src="img/doughnut10.jpg" alt="Doughnut"></div>
+            <div class="doughnut-card"><img src="img/doughnut2.jpg" alt="Doughnut"></div>
+            <div class="doughnut-card"><img src="img/doughnut3.jpg" alt="Doughnut"></div>
+            <div class="doughnut-card"><img src="img/doughnut4.jpg" alt="Doughnut"></div>
+            <div class="doughnut-card"><img src="img/doughnut4.png" alt="Doughnut"></div>
+            <div class="doughnut-card"><img src="img/doughnut5.jpg" alt="Doughnut"></div>
+            <div class="doughnut-card"><img src="img/doughnut6.jpg" alt="Doughnut"></div>
+            <div class="doughnut-card"><img src="img/doughnut7.jpg" alt="Doughnut"></div>
+        </div>
+    </main>
+
+    <footer class="magical-footer">
+    <div class="footer-wave">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+        </svg>
+    </div>
+
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2>Sweet Heaven</h2>
+            <p>Spreading joy, one sprinkle at a time. ✨</p>
+            <div class="social-icons">
+                <a href="#" class="icon">Instagram</a>
+                <a href="#" class="icon">Facebook</a>
+                <a href="#" class="icon">TikTok</a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="#category">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#AboutUs">Special Order</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Visit Us</h3>
+            <p>📍 53 Steve Lane, Pretoria</p>
+            <p>⏰ Mon - Sat: 9am - 8pm</p>
+            <p>📞 076 909 7048</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Sweet Heaven Bakery. All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+</body>
+</html>

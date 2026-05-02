@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sweet Heaven</title>
+    <link rel="stylesheet" href="Styles/Style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Pacifico&family=Quicksand:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="sprinkle-container">
+    <div class="sprinkle"></div>
+    <div class="sprinkle"></div>
+    <div class="sprinkle"></div>
+    <div class="sprinkle"></div>
+    <div class="sprinkle"></div>
+    </div>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <div class="video-overlay"></div> <nav class="glass-nav">
+        <a href="Home.html">Home</a>
+        <a href="#category">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#AboutUs">Special</a>
+    </nav>
+
+    <div class="hero-text">
+        <h1>Sweet Heaven</h1>
+        <p class="hero-subtitle">Where every bite is a dream come true</p>
+    </div>
+
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="Video/coco.mp4" type="video/mp4">
+    </video>
+</header>
+<!-- ================= CATEGORY ================= -->
+<section id="category">
+    <h2>Our Sweet Menu</h2>
+    <div class="menu-grid">
+        <a href="Cakes.html" class="menu-card">
+            <img src="images/cover-cake.jpg" alt="Cake">
+            <div class="card-label">Cakes</div>
+        </a>
+        <a href="Cookies.html" class="menu-card">
+            <img src="images/cover-cookie.jpg" alt="Cookie">
+            <div class="card-label">Cookies</div>
+        </a>
+        <a href="Doughnut.html" class="menu-card">
+            <img src="images/cover-doughnut.jpg" alt="Doughnut">
+            <div class="card-label">Doughnuts</div>
+        </a>
+        <a href="Drinks.html" class="menu-card">
+            <img src="images/cover-drink.jpg" alt="Drink">
+            <div class="card-label">Drinks</div>
+        </a>
+        <a href="Ice-cream.html" class="menu-card">
+            <img src="images/cover-ice.jpg" alt="Ice-cream">
+            <div class="card-label">Ice-cream</div>
+        </a>
+        <a href="Cupcake.html" class="menu-card">
+            <img src="images/cover-cup.jpg" alt="Cupcake">
+            <div class="card-label">Cupcake</div>
+        </a>
+    </div>
+</section>
+
+<section id="flow">
+    <div class="flow-container">
+        <video class="flow-video" autoplay muted loop playsinline>
+            <source src="Video/worker.mp4" type="video/mp4">
+        </video>
+        <div class="flow-overlay">
+            <h3>Freshly Made Every Day</h3>
+        </div>
+    </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+    <h2>Our Desserts</h2>
+
+    <div class="gallery-row top-row">
+    <div class="track">
+        <img src="img/1.jpg">
+        <img src="img/2.jpg">
+        <img src="img/3.jpg">
+        <img src="img/4.jpg">
+        <img src="img/5.jpg">
+        <img src="img/6.jpg">
+        <img src="img/7.jpg">
+        <img src="img/8.jpg">
+        <img src="img/9.jpg">
+        <img src="img/10.jpg">
+    </div>
+</div>
+
+<div class="gallery-row bottom-row">
+    <div class="track">
+        
+        <img src="img/9.jpg">
+        <img src="img/8.jpg">
+        
+        
+        
+        <img src="img/1.jpg">
+        <img src="img/5.jpg">
+        <img src="img/3.jpg">
+        <img src="img/7.jpg">
+    </div>
+</div>
+
+</section>
+
+
+<!-- ================= ABOUT US ================= -->
+<section id="AboutUs">
+    <video class="bg-video" autoplay muted loop playsinline>
+        <source src="Video/boom.mp4" type="video/mp4">
+    </video>
+
+    <div class="content">
+        <div id="order-form" class="glass-box">
+            <h2>🎨 Design Your Dream Cake</h2>
+            <p>Tell us your vision, and we'll bake it to life!</p>
+            <form id="custom-cake-form" onsubmit="handleWish(event)">
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="text" placeholder=" Email" required>
+                <div class="form-row">
+                    <select required>
+                        <option value="">Occasion</option>
+                        <option>Birthday</option>
+                        <option>Wedding</option>
+                        <option>Anniversary</option>
+                        <option>Just Because!</option>
+                    </select>
+                    <input type="date" required title="Pickup Date">
+                </div>
+
+                <select required>
+                    <option value="">Preferred Flavor</option>
+                    <option>Vanilla Bean</option>
+                    <option>Deep Chocolate</option>
+                    <option>Red Velvet</option>
+                    <option>Strawberry Dream</option>
+                </select>
+
+                <div class="upload-container">
+                        <label for="cake-upload" class="file-label">
+                            <span>📸 Upload Inspiration Photos</span>
+                            <input type="file" id="cake-upload" accept="image/*" multiple onchange="previewFiles()">
+                        </label>
+                    <div id="file-preview-container"></div>
+                 </div>
+
+                <textarea placeholder="Describe your dream design (colors, themes, toppings)..." required></textarea>
+
+                <button type="submit">✨ Send My Wish ✨</button>
+            </form>
+        </div>
+
+        <div id="about-text" class="glass-box">
+    <h2>The Magic Behind the Bake</h2>
+    
+    <div class="feature-steps">
+        <div class="step">
+            <span class="step-number">01</span>
+            <div class="step-info">
+                <h3>Share Your Vision</h3>
+                <p>Upload your inspiration and tell us your favorite flavors.</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">02</span>
+            <div class="step-info">
+                <h3>Baker's Consultation</h3>
+                <p>Our head baker reaches out within 24h to perfect the plan.</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">03</span>
+            <div class="step-info">
+                <h3>Handcrafted Magic</h3>
+                <p>We bake using premium ingredients and a sprinkle of stardust.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="trust-footer">
+        <div class="badge">✨ Freshly Baked</div>
+        <div class="badge">🍓 Organic Ingredients</div>
+        <div class="badge">🚚 Hand Delivered</div>
+    </div>
+</div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="magical-footer">
+    <div class="footer-wave">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+        </svg>
+    </div>
+
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2>Sweet Heaven</h2>
+            <p>Spreading joy, one sprinkle at a time. ✨</p>
+            <div class="social-icons">
+                <a href="#" class="icon">Instagram</a>
+                <a href="#" class="icon">Facebook</a>
+                <a href="#" class="icon">TikTok</a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="#category">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#AboutUs">Special Order</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Visit Us</h3>
+            <p>📍 53 Steve Lane, Pretoria</p>
+            <p>⏰ Mon - Sat: 9am - 8pm</p>
+            <p>📞 076 909 7048</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Sweet Heaven Bakery. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/velocity/2.0.6/velocity.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
